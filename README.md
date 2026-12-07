@@ -8,3 +8,12 @@ documents that must be publicly reachable for TestFlight and App Store review.
 - Privacy: https://stephen20020.github.io/stagehand-support/privacy.html
 
 Contact: wheelerstephen2002@gmail.com
+
+## Updating
+
+Edit the HTML, commit to `main`, push. GitHub Pages republishes in about a
+minute (repo → Actions shows the "pages build and deployment" run).
+
+**Don't rename `support.html` or `privacy.html`.** The app links to those exact
+addresses (`StageHand/Config/AppInfo.swift` in the app repo), and App Store
+Connect lists them too. A rename breaks both until a new app build ships.
